@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人简介</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      font-family: "Microsoft YaHei", -apple-system, sans-serif;
+      line-height: 1.75;
+      background: #f6f8fa;
+      color: #24292f;
+    }
+    .card {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 36px;
+      background: #fff;
+      border: 1px solid #d0d7de;
+      border-radius: 12px;
+    }
+    h1 { margin: 0 0 4px; font-size: 26px; }
+    .sub { margin: 0 0 24px; color: #57606a; font-size: 14px; }
+    h2 { margin: 28px 0 8px; font-size: 16px; }
+    ul { margin: 0; padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>张三</h1>
+    <p class="sub">计算机学院 · 软件工程 · 2024 级</p>
+
+    <h2>关于我</h2>
+    <p>正在学习 Linux、Git 与 Docker 容器化部署，这个页面是我第一次把静态网站打包成镜像并跑起来的成果。</p>
+
+    <h2>技能</h2>
+    <ul>
+      <li>C / C++ 基础语法与数据结构</li>
+      <li>HTML + CSS 静态页面</li>
+      <li>Git 版本管理、Docker 镜像构建</li>
+    </ul>
+
+    <h2>部署方式</h2>
+    <ul>
+      <li>页面托管在 Nginx 容器中</li>
+      <li>源码上传到 GitHub</li>
+      <li>docker compose 启动 web + gateway 两个容器</li>
+    </ul>
+  </div>
+</body>
+</html>
