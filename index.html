@@ -22,6 +22,19 @@
       border: 1px solid #d0d7de;
       border-radius: 12px;
     }
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+    .profile img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1px solid #d0d7de;
+    }
     h1 { margin: 0 0 4px; font-size: 26px; }
     .sub { margin: 0 0 24px; color: #57606a; font-size: 14px; }
     h2 { margin: 28px 0 8px; font-size: 16px; }
@@ -30,10 +43,15 @@
 </head>
 <body>
   <div class="card">
-    <h1>何远锋</h1>
-    <p class="sub">数学与系统科学学院 · 软件工程 · 2026 级</p>
+  <div class="profile">
+    <img src="images/photo.jpg" alt="个人照片">
+    <div>
+      <h1>何远锋</h1>
+      <p class="sub">数学与系统科学学院 · 软件工程 · 2026 级</p>
+    </div>
+  </div>
 
-    <h2>关于我</h2>
+  <h2>关于我</h2>
     <p>正在学习 Linux、Git 与 Docker 容器化部署，这个页面是我第一次把静态网站打包成镜像并跑起来的成果。</p>
 
     <h2>技能</h2>
